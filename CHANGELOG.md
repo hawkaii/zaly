@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.17.1](https://github.com/folke/zaly/compare/v0.17.0...v0.17.1) (2026-12-27)
+
+
+### 🩹 Fixes
+
+* **ai:** update OpenRouter app attribution ([a7c2b8c](https://github.com/folke/zaly/commit/a7c2b8cb81be163de9e82a5f4bd1e7a9f78c0fa1))
+* **models:** update models.dev catalog ([#131](https://github.com/folke/zaly/issues/131)) ([d5d2d58](https://github.com/folke/zaly/commit/d5d2d589d45696a388def13c550c07c1599fe5f2))
+
 ## [0.17.0](https://github.com/folke/zaly/compare/v0.16.2...v0.17.0) (2026-12-25)
 
 
